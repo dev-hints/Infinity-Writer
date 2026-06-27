@@ -1,0 +1,115 @@
+.iw-editor {
+    min-height: 200px;
+    padding: 1.5rem;
+    outline: none;
+    overflow-y: auto;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    background-color: var(--iw-bg);
+}
+
+.iw-editor[contenteditable="true"]:empty:before {
+    content: attr(data-placeholder);
+    color: var(--iw-text-muted);
+    pointer-events: none;
+    display: block;
+}
+
+/* Base typography for exported HTML compatibility */
+.iw-editor h1, .iw-editor h2, .iw-editor h3, .iw-editor h4, .iw-editor h5, .iw-editor h6 {
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--iw-text);
+}
+
+.iw-editor h1 { font-size: 2.25rem; }
+.iw-editor h2 { font-size: 1.875rem; }
+.iw-editor h3 { font-size: 1.5rem; }
+.iw-editor h4 { font-size: 1.25rem; }
+.iw-editor h5 { font-size: 1.125rem; }
+.iw-editor h6 { font-size: 1rem; }
+
+.iw-editor p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.iw-editor a {
+    color: var(--iw-primary);
+    text-decoration: underline;
+}
+
+.iw-editor ul, .iw-editor ol {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    padding-left: 2rem;
+}
+
+.iw-editor li {
+    margin-bottom: 0.25rem;
+}
+
+.iw-editor blockquote {
+    border-left: 4px solid var(--iw-border-focus);
+    margin: 1.5rem 0;
+    padding-left: 1rem;
+    color: var(--iw-text-muted);
+    font-style: italic;
+}
+
+.iw-editor pre {
+    background-color: var(--iw-bg-card);
+    padding: 1rem;
+    border-radius: var(--iw-radius);
+    border: 1px solid var(--iw-border);
+    overflow-x: auto;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 0.875rem;
+}
+
+.iw-editor code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    background-color: var(--iw-bg-card);
+    padding: 0.2em 0.4em;
+    border-radius: var(--iw-radius-sm);
+    font-size: 0.875em;
+    border: 1px solid var(--iw-border);
+}
+
+.iw-editor pre code {
+    background-color: transparent;
+    padding: 0;
+    border: none;
+    font-size: inherit;
+}
+
+.iw-editor img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--iw-radius-sm);
+}
+
+.iw-editor table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+}
+
+.iw-editor th, .iw-editor td {
+    border: 1px solid var(--iw-border);
+    padding: 0.5rem;
+    text-align: left;
+}
+
+.iw-editor th {
+    background-color: var(--iw-bg-toolbar);
+    font-weight: 600;
+}
+
+.iw-editor hr {
+    border: 0;
+    border-top: 1px solid var(--iw-border);
+    margin: 2rem 0;
+}

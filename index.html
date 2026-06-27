@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity Writer</title>
+    <link rel="icon" type="image/png" href="./assets/infinity-icon.png">
+    
+    <!-- Editor Core Styles -->
+    <link rel="stylesheet" href="./css/theme.css">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/editor.css">
+    <link rel="stylesheet" href="./css/toolbar.css">
+    <link rel="stylesheet" href="./css/dialog.css">
+    
+    <style>
+        body {
+            background-color: #f1f5f9;
+            margin: 0;
+            padding: 40px 20px;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #0f172a;
+            }
+        }
+
+        .demo-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .header {
+            margin-bottom: 2rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .header-logo {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 1rem;
+        }
+
+        .header h1 {
+            color: #2563eb;
+            margin: 0 0 0.5rem 0;
+            font-size: 2.5rem;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .header h1 {
+                color: #60a5fa;
+            }
+            .header p {
+                color: #94a3b8;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-container">
+        <div class="header">
+            <img src="./assets/infinity-icon.png" alt="Infinity Logo" class="header-logo">
+            <h1>Infinity Writer</h1>
+            <p>A modern, lightweight, framework-independent Rich Text Editor.</p>
+        </div>
+        
+        <!-- The element to mount the editor onto -->
+        <div id="editor-app"></div>
+    </div>
+
+    <!-- Initialize Editor -->
+    <script type="module">
+        import { InfinityWriter } from './js/core/editor.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const editor = new InfinityWriter('#editor-app', {
+                placeholder: 'Start writing your infinity masterpiece...',
+                theme: 'auto'
+            });
+            
+            // Set some initial content for demonstration
+            editor.setHTML(`
+                <h1>Welcome to Infinity Writer</h1>
+                <p>This is a demonstration of the <strong>Infinity Writer</strong> rich text editor.</p>
+                <p>It supports all basic formatting like <em>italic</em>, <u>underline</u>, and <strike>strikethrough</strike>.</p>
+                <blockquote>It is completely framework independent and outputs clean, semantic HTML.</blockquote>
+                <ul>
+                    <li>Extremely Lightweight</li>
+                    <li>Fast and Responsive</li>
+                    <li>Auto Light/Dark Theme Support</li>
+                </ul>
+            `);
+        });
+    </script>
+</body>
+</html>

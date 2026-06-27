@@ -1,0 +1,21 @@
+{
+  "name": "infinity-writer",
+  "version": "1.0.0",
+  "description": "A modern, lightweight, modular, framework-independent Rich Text Editor.",
+  "main": "js/core/editor.js",
+  "scripts": {
+    "dev": "serve . -l 3000",
+    "start": "serve . -l 3000"
+  },
+  "keywords": [
+    "wysiwyg",
+    "editor",
+    "rich-text",
+    "vanilla"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}

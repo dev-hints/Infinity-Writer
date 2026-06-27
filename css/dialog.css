@@ -1,0 +1,198 @@
+.iw-dialog-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(15, 23, 42, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.2s ease;
+}
+
+.iw-dialog-overlay.iw-active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.iw-dialog {
+    background-color: var(--iw-bg-card);
+    border-radius: var(--iw-radius-md);
+    box-shadow: var(--iw-shadow-md);
+    border: 1px solid var(--iw-border);
+    width: 100%;
+    max-width: 400px;
+    transform: translateY(-20px);
+    transition: transform 0.2s ease;
+}
+
+.iw-dialog-overlay.iw-active .iw-dialog {
+    transform: translateY(0);
+}
+
+.iw-dialog-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--iw-border);
+}
+
+.iw-dialog-title {
+    margin: 0;
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--iw-text);
+}
+
+.iw-dialog-close {
+    background: transparent;
+    border: none;
+    color: var(--iw-text-muted);
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: var(--iw-radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.iw-dialog-close:hover {
+    background-color: var(--iw-bg-hover);
+    color: var(--iw-text);
+}
+
+.iw-dialog-body {
+    padding: 1.5rem;
+}
+
+.iw-form-group {
+    margin-bottom: 1rem;
+}
+
+.iw-form-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: var(--iw-text);
+}
+
+.iw-form-input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    font-family: inherit;
+    font-size: 0.875rem;
+    color: var(--iw-text);
+    background-color: var(--iw-bg);
+    border: 1px solid var(--iw-border);
+    border-radius: var(--iw-radius-sm);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    resize: vertical;
+}
+
+.iw-form-input:focus {
+    border-color: var(--iw-primary);
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.iw-dialog-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    padding: 1rem 1.5rem;
+    border-top: 1px solid var(--iw-border);
+    background-color: var(--iw-bg-toolbar);
+    border-bottom-left-radius: var(--iw-radius-md);
+    border-bottom-right-radius: var(--iw-radius-md);
+}
+
+.iw-btn {
+    padding: 0.5rem 1rem;
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: var(--iw-radius-sm);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+}
+
+.iw-btn-secondary {
+    background-color: transparent;
+    color: var(--iw-text);
+    border-color: var(--iw-border);
+}
+
+.iw-btn-secondary:hover {
+    background-color: var(--iw-bg-hover);
+}
+
+.iw-btn-primary {
+    background-color: var(--iw-primary);
+    color: #FFFFFF;
+}
+
+.iw-btn-primary:hover {
+    background-color: var(--iw-primary-hover);
+}
+
+/* Advanced Form Controls */
+.iw-form-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.iw-form-row .iw-form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.iw-form-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--iw-text);
+    cursor: pointer;
+    user-select: none;
+}
+
+.iw-form-checkbox input[type="checkbox"] {
+    width: 1rem;
+    height: 1rem;
+    cursor: pointer;
+}
+
+.iw-form-range {
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.iw-form-file {
+    display: block;
+    width: 100%;
+    font-size: 0.875rem;
+    color: var(--iw-text);
+}
+
+.iw-form-file::file-selector-button {
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--iw-radius-sm);
+    border: 1px solid var(--iw-border);
+    background-color: var(--iw-bg-toolbar);
+    color: var(--iw-text);
+    cursor: pointer;
+    margin-right: 1rem;
+    transition: background-color 0.2s ease;
+}
+
+.iw-form-file::file-selector-button:hover {
+    background-color: var(--iw-bg-hover);
+}

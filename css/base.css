@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+.infinity-writer-container {
+    box-sizing: border-box;
+    font-family: var(--iw-font-family);
+    color: var(--iw-text);
+    background-color: var(--iw-bg);
+    line-height: var(--iw-line-height);
+    font-size: var(--iw-font-size);
+}
+
+.infinity-writer-container *,
+.infinity-writer-container *::before,
+.infinity-writer-container *::after {
+    box-sizing: inherit;
+}
+
+/* Scrollbar styling for the editor */
+.infinity-writer-container ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.infinity-writer-container ::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.infinity-writer-container ::-webkit-scrollbar-thumb {
+    background-color: var(--iw-border-focus);
+    border-radius: var(--iw-radius-md);
+}
+
+.infinity-writer-container ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--iw-text-muted);
+}

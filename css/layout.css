@@ -1,0 +1,38 @@
+.iw-wrapper {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--iw-border);
+    border-radius: var(--iw-radius);
+    background-color: var(--iw-bg);
+    overflow: hidden;
+    box-shadow: var(--iw-shadow-sm);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.iw-wrapper:focus-within {
+    border-color: var(--iw-primary);
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.iw-theme-dark .iw-wrapper:focus-within {
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+}
+
+.iw-editor-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+/* Fullscreen mode */
+.iw-wrapper.iw-fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
+    border-radius: 0;
+    border: none;
+}

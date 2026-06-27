@@ -1,0 +1,105 @@
+.iw-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 0.5rem;
+    background-color: var(--iw-bg-toolbar);
+    border-bottom: 1px solid var(--iw-border);
+    gap: 0.25rem;
+}
+
+.iw-toolbar-group {
+    display: flex;
+    align-items: center;
+    gap: 0.125rem;
+    padding-right: 0.5rem;
+    margin-right: 0.25rem;
+    border-right: 1px solid var(--iw-border);
+}
+
+.iw-toolbar-group:last-child {
+    border-right: none;
+    margin-right: 0;
+    padding-right: 0;
+}
+
+.iw-toolbar-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid transparent;
+    border-radius: var(--iw-radius-sm);
+    background: transparent;
+    color: var(--iw-text-muted);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 0;
+}
+
+.iw-toolbar-btn svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+}
+
+.iw-toolbar-btn:hover {
+    background-color: var(--iw-bg-hover);
+    color: var(--iw-text);
+}
+
+.iw-toolbar-btn.iw-active {
+    background-color: var(--iw-bg-active);
+    color: var(--iw-primary);
+    border-color: var(--iw-border-focus);
+}
+
+.iw-toolbar-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background-color: transparent;
+}
+
+/* Select dropdowns for font, size, heading */
+.iw-toolbar-select {
+    height: 32px;
+    padding: 0 0.5rem;
+    border: 1px solid transparent;
+    border-radius: var(--iw-radius-sm);
+    background-color: transparent;
+    color: var(--iw-text);
+    font-family: inherit;
+    font-size: 0.875rem;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease;
+    appearance: none;
+    /* Custom arrow */
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="%2364748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>');
+    background-repeat: no-repeat;
+    background-position: right 0.5rem center;
+    padding-right: 2rem;
+}
+
+.iw-theme-dark .iw-toolbar-select {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="%23CBD5E1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>');
+}
+
+.iw-toolbar-select:hover {
+    background-color: var(--iw-bg-hover);
+    border-color: var(--iw-border);
+}
+
+.iw-toolbar-select:focus {
+    border-color: var(--iw-primary);
+    box-shadow: 0 0 0 1px var(--iw-primary);
+}
+
+.iw-toolbar-divider {
+    width: 1px;
+    height: 24px;
+    background-color: var(--iw-border);
+    margin: 0 0.25rem;
+}
