@@ -19,7 +19,7 @@
 
 Infinity Writer strictly focuses on generating clean, semantic, and production-ready HTML that natively supports dark mode right out of the box.
 
-## ✨ Key Features
+##  Key Features
 
 - **Zero Dependencies**: Built entirely with Vanilla JavaScript and native DOM APIs. No heavy libraries, no bloat.
 - **Framework Agnostic**: Works perfectly with React, Vue, Svelte, Angular, or simple static HTML pages.
@@ -30,7 +30,7 @@ Infinity Writer strictly focuses on generating clean, semantic, and production-r
 - **View Source**: Instantly inspect the raw semantic HTML being generated in real-time.
 - **SVG Iconography**: High-quality, fast-rendering inline SVG icons for the entire UI.
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Installation
 
@@ -81,7 +81,7 @@ Include the modular CSS files and instantiate the editor in your JavaScript.
 </html>
 ```
 
-## 🛠️ API & Configuration
+##  API & Configuration
 
 ### `new InfinityWriter(selector, options)`
 
@@ -97,7 +97,7 @@ Include the modular CSS files and instantiate the editor in your JavaScript.
 - **`editor.getText()`**: Returns the plain text representation of the content.
 - **`editor.clear()`**: Empties the editor.
 
-## 🏗️ Project Architecture
+##  Project Architecture
 
 ```
 infinity-writer/
@@ -119,11 +119,11 @@ infinity-writer/
 └── index.html       # Development & Demo Page
 ```
 
-## 🤝 Contributing
+##  Contributing
 
 We welcome contributions! If you'd like to help improve Infinity Writer (e.g., adding Markdown support, advanced tables, or plugin APIs), please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting a pull request.
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
